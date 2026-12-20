@@ -125,8 +125,8 @@ Antes de programar, pasé **más de seis años coordinando equipos en hostelerí
 <br/>
 
 - **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** — IES Río Arba · hasta junio de 2027
-- **Grado en Educación Social** — Universidad de Burgos · *(indica: finalizado / años cursados)*
-- **Especialización prevista:** curso de especialización o máster en Big Data e Inteligencia Artificial
+- **Grado en Educación Social** — Universidad de Burgos · 
+- **Especialización prevista:** curso de especialización en Big Data e Inteligencia Artificial
 
 </details>
 
