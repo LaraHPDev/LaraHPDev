@@ -36,9 +36,9 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 
 ### Proyecto destacado
 
-#### 🅿️ Parkalia Zaragoza — aparcamiento inteligente con IA
+####  Parkalia Zaragoza — aparcamiento inteligente con IA
 
-<sub>🔒 Repositorio privado. Puedo enseñar el código y una demo en una entrevista.</sub>
+<sub> Repositorio privado. Puedo enseñar el código y una demo en una entrevista.</sub>
 
 <sub>`Python` · `FastAPI` · `MySQL (3FN)` · `Google Gemini 2.0 Flash` · `RAG multiagente` · `React Native (Expo)` · `APScheduler` · `JWT` · `Bcrypt` · `API REST`</sub>
 
