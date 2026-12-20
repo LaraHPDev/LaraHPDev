@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="LaraHPDev — AI & Full Stack Developer · Disponible para prácticas de marzo a mayo · Movilidad geográfica total"/>
+<img src="assets/header.svg" width="100%" alt="LaraHPDev — Desarrolladora Full Stack e IA aplicada · Disponible para prácticas (FCT) de marzo a mayo · Movilidad geográfica total"/>
 
 <div align="center">
 
@@ -12,23 +12,23 @@
 
 ### Sobre mí
 
-Estudiante de **Desarrollo de Aplicaciones Web (DAW)** con foco en **inteligencia artificial aplicada**: me interesa crear soluciones tecnológicas eficientes que unan backend, bases de datos y modelos de lenguaje.
+Estudiante de **Desarrollo de Aplicaciones Web (DAW)** especializada en **inteligencia artificial aplicada**. Diseño soluciones eficientes que conectan backend, bases de datos y modelos de lenguaje.
 
-Antes de programar pasé **más de seis años coordinando equipos en hostelería internacional de alto nivel**. De ahí traigo lo que no se aprende en un tutorial: organización de procesos, comunicación con clientes de todo el mundo y resolver incidencias con calma y rapidez.
+Antes de programar, pasé **más de seis años coordinando equipos en hostelería internacional de alto nivel**. Esa etapa me dio lo que no enseña ningún tutorial: organizar procesos, comunicarme con clientes de todo el mundo y resolver incidencias con calma y rapidez.
 
 <table>
 <tr>
 <td width="33%" valign="top"><b>Busco</b><br/>Prácticas (FCT) en desarrollo de software, datos o IA</td>
 <td width="33%" valign="top"><b>Disponibilidad</b><br/>De marzo a mayo · movilidad geográfica total</td>
-<td width="33%" valign="top"><b>Idiomas</b><br/>Español nativo · Alemán (dominio) · Inglés intermedio</td>
+<td width="33%" valign="top"><b>Idiomas</b><br/>Español nativo · Alemán (dominio) · Inglés intermedio (lectura técnica fluida)</td>
 </tr>
 </table>
 
 ### Ahora mismo
 
-- **Construyendo:** Parkalia Zaragoza, aparcamiento inteligente con IA
-- **Aprendiendo:** Big Data e inteligencia artificial · Laravel · Docker
-- **Siguiente paso:** especialización en Big Data e IA al terminar DAW
+- **Construyendo:** Parkalia Zaragoza, una app de aparcamiento inteligente con IA
+- **Aprendiendo:** Laravel · Docker · fundamentos de Big Data e IA
+- **Siguiente paso:** especialización en Big Data e IA al terminar DAW (junio de 2027)
 
 ### Método
 
@@ -36,18 +36,18 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 
 ### Proyecto destacado
 
-####  Parkalia Zaragoza — aparcamiento inteligente con IA
+#### Parkalia Zaragoza · aparcamiento inteligente con IA
 
-<sub> Repositorio privado. Puedo enseñar el código y una demo en una entrevista.</sub>
+<sub>Repositorio privado. Puedo mostrar el código y una demo en una entrevista.</sub>
 
 <sub>`Python` · `FastAPI` · `MySQL (3FN)` · `Google Gemini 2.0 Flash` · `RAG multiagente` · `React Native (Expo)` · `APScheduler` · `JWT` · `Bcrypt` · `API REST`</sub>
 
 | | |
 |---|---|
-| **Problema** | Buscar aparcamiento en ciudad es lento por la falta de sistemas integrados, y los modelos de IA pueden "alucinar" al consultar datos no estructurados. |
+| **Problema** | Aparcar en la ciudad es lento porque faltan sistemas integrados. Además, los modelos de IA pueden "alucinar" cuando consultan datos no estructurados. |
 | **Reto** | Diseñar un ecosistema de movilidad con backend asíncrono, ingesta de datos en tiempo real y análisis semántico sobre una base de datos relacional estricta. |
-| **Solución** | Modelo relacional en 3FN con MySQL · arquitectura **RAG multiagente** asíncrona con `asyncio.gather()` · ingesta automática con APScheduler desde la API de **Datos Abiertos de Zaragoza** · extracción semántica con Gemini (etiquetas JSON) · autenticación *stateless* con JWT y Bcrypt. |
-| **Resultado** | Un conjunto de datos estricto y predecible que **evita las alucinaciones del modelo**, con consultas en tiempo real y una app móvil fluida en React Native. |
+| **Solución** | Modelo relacional en 3FN con MySQL · arquitectura **RAG multiagente** asíncrona con `asyncio.gather()` · ingesta automática con APScheduler desde la API de **Datos Abiertos de Zaragoza** · extracción semántica con Gemini mediante etiquetas JSON · autenticación *stateless* con JWT y Bcrypt. |
+| **Resultado** | Datos estrictos y predecibles que **reducen las alucinaciones del modelo**, consultas en tiempo real y una app móvil fluida en React Native. *(Añade aquí una cifra: nº de aparcamientos integrados, tiempo de respuesta, frecuencia de actualización…)* |
 
 ### Competencias
 
@@ -91,10 +91,10 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 <td width="50%" valign="top">
 
 **Cómo trabajo**
-- Trabajo en equipo y proactividad
+- Proactividad y trabajo en equipo
 - Adaptabilidad y responsabilidad
 - Atención al detalle
-- Lectura fluida de documentación técnica en inglés y alemán
+- Lectura de documentación técnica en inglés y alemán
 
 </td>
 </tr>
@@ -102,8 +102,6 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 
 ### Actividad
 
-<!-- Tarjetas con la paleta Medianoche y Cian. Alternativas con la misma filosofía:
-     cambia los parámetros de color por &theme=tokyonight, &theme=nord o &theme=catppuccin_mocha -->
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=LaraHPDev&show_icons=true&include_all_commits=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=F8FAFC&border_color=1E293B&border_radius=12" alt="Estadísticas de GitHub"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LaraHPDev&layout=compact&langs_count=6&bg_color=0F172A&title_color=38BDF8&text_color=F8FAFC&border_color=1E293B&border_radius=12" alt="Lenguajes más usados"/>
@@ -114,7 +112,7 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 <br/>
 
 - **Jefa de Recepción · Wellness & Spa** — Gran Meliá Sancti Petri · 2018 – 2024
-  Coordinación de equipos y turnos, atención a huéspedes internacionales, caja y facturación, pedidos y control de stock, resolución de incidencias.
+  Coordinación de equipos y turnos, atención a huéspedes internacionales, caja y facturación, pedidos, control de stock y resolución de incidencias.
 - **Encargada de Caja** — Hipotels Barrosa Park · 2016 – 2018
   Atención al cliente, gestión de caja y pagos, control de comandas y organización del área de trabajo.
 - **Becaria en biblioteca** — Centro UNED
@@ -126,8 +124,8 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 <summary><b>Formación</b></summary>
 <br/>
 
-- **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** — IES Río Arba · finalización en junio de 2027
-- **Grado en Educación Social** — Universidad de Burgos
+- **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** — IES Río Arba · hasta junio de 2027
+- **Grado en Educación Social** — Universidad de Burgos · *(indica: finalizado / años cursados)*
 - **Especialización prevista:** curso de especialización o máster en Big Data e Inteligencia Artificial
 
 </details>
@@ -135,5 +133,5 @@ Antes de programar pasé **más de seis años coordinando equipos en hostelería
 <br/>
 
 <div align="center">
-<sub>¿Conversamos? &nbsp;·&nbsp; <a href="https://linkedin.com/in/Nina Henkel">escríbeme por LinkedIn</a></sub>
+<sub>¿Hablamos? &nbsp;·&nbsp; <a href="https://linkedin.com/in/LaraHPDev">Escríbeme por LinkedIn</a></sub>
 </div>
